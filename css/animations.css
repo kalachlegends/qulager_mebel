@@ -247,6 +247,10 @@
 }
 
 .gallery__item.gallery--hide {
+  display: none !important;
+}
+
+.gallery__item.gallery--hiding {
   opacity: 0;
   transform: scale(0.9);
   pointer-events: none;

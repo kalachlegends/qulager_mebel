@@ -416,16 +416,19 @@ function initHeroAnimation() {
 
         if (show) {
           item.classList.remove('gallery--hide');
-          item.style.display = '';
+          item.classList.remove('gallery--hiding');
+          item.style.opacity = '0';
+          item.style.transform = 'scale(0.9)';
           setTimeout(() => {
             item.style.opacity = '1';
             item.style.transform = '';
           }, i * 60);
         } else {
-          item.style.opacity = '0';
-          item.style.transform = 'scale(0.9)';
+          item.classList.add('gallery--hiding');
+          item.classList.remove('gallery--hide');
           setTimeout(() => {
             item.classList.add('gallery--hide');
+            item.classList.remove('gallery--hiding');
           }, 350);
         }
       });
@@ -499,6 +502,16 @@ function initHeroAnimation() {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       const item = btn.closest('.gallery__item');
+      const visible = getVisible();
+      const idx = visible.indexOf(item);
+      open(idx >= 0 ? idx : 0);
+    });
+  });
+
+  document.querySelectorAll('.gallery__item-inner').forEach((inner) => {
+    inner.addEventListener('click', (e) => {
+      if (e.target.closest('.gallery__zoom')) return;
+      const item = inner.closest('.gallery__item');
       const visible = getVisible();
       const idx = visible.indexOf(item);
       open(idx >= 0 ? idx : 0);
