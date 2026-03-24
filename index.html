@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Qualager Mebel — мебель на заказ в Караганде. Кухни, шкафы-купе, гардеробные, офисная мебель. Индивидуальный подход, высокое качество.">
+  <title>Qualager Mebel — Мебель на заказ в Караганде</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ========== PRELOADER ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__logo">Q</div>
+      <div class="preloader__line"></div>
+      <span class="preloader__text">Qualager Mebel</span>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="#hero" class="header__logo">
+        <span class="header__logo-q">Q</span>ualager
+        <span class="header__logo-accent"> Mebel</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="#about" class="header__link">О нас</a>
+        <a href="#services" class="header__link">Услуги</a>
+        <a href="#palette" class="header__link">Материалы</a>
+        <a href="#gallery" class="header__link">Галерея</a>
+        <a href="#process" class="header__link">Процесс</a>
+        <a href="#contact" class="header__link">Контакты</a>
+      </nav>
+      <a href="#order" class="btn btn--outline header__cta">Оставить заявку</a>
+      <button class="header__burger" id="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileClose" aria-label="Закрыть">✕</button>
+    <nav class="mobile-nav__links">
+      <a href="#about" class="mobile-nav__link">О нас</a>
+      <a href="#services" class="mobile-nav__link">Услуги</a>
+      <a href="#palette" class="mobile-nav__link">Материалы</a>
+      <a href="#gallery" class="mobile-nav__link">Галерея</a>
+      <a href="#process" class="mobile-nav__link">Процесс</a>
+      <a href="#contact" class="mobile-nav__link">Контакты</a>
+      <a href="#order" class="btn btn--gold mobile-nav__cta">Оставить заявку</a>
+    </nav>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__particles" id="heroParticles"></div>
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__subtitle" data-delay="200">Мебель ручной работы · Карагандa</p>
+      <h1 class="hero__title" id="heroTitle">
+        <span class="hero__title-line">Воплощаем</span>
+        <span class="hero__title-line hero__title-line--accent">ваши идеи</span>
+        <span class="hero__title-line">в мебель</span>
+      </h1>
+      <p class="hero__desc" data-delay="800">
+        Изготавливаем мебель на заказ по индивидуальным размерам.<br>
+        От замера до установки — всё под ключ.
+      </p>
+      <div class="hero__actions" data-delay="1000">
+        <a href="#order" class="btn btn--gold btn--lg">
+          <span>Оставить заявку</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#gallery" class="btn btn--ghost btn--lg">Посмотреть работы</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+      <span>Прокрутить</span>
+    </div>
+
+    <!-- Floating decorative elements -->
+    <div class="hero__deco hero__deco--1"></div>
+    <div class="hero__deco hero__deco--2"></div>
+    <div class="hero__deco hero__deco--3"></div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal-left">
+          <div class="about__img-wrap">
+            <div class="about__img about__img--1">
+              <div class="about__img-placeholder">
+                <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="500" fill="#2a2a2a"/>
+                  <rect x="40" y="80" width="320" height="200" rx="4" fill="#3a3a3a"/>
+                  <rect x="40" y="300" width="150" height="160" rx="4" fill="#3a3a3a"/>
+                  <rect x="210" y="300" width="150" height="160" rx="4" fill="#3a3a3a"/>
+                  <rect x="60" y="100" width="280" height="160" rx="2" fill="#c9a96e" opacity="0.15"/>
+                  <path d="M160 180 L200 140 L240 180" stroke="#c9a96e" stroke-width="2" opacity="0.6"/>
+                  <circle cx="200" cy="200" r="20" stroke="#c9a96e" stroke-width="1" opacity="0.4"/>
+                  <text x="200" y="460" text-anchor="middle" fill="#c9a96e" font-size="14" opacity="0.6" font-family="serif">Qualager Mebel</text>
+                </svg>
+              </div>
+            </div>
+            <div class="about__img about__img--2">
+              <div class="about__img-placeholder">
+                <svg viewBox="0 0 300 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="350" fill="#252525"/>
+                  <rect x="20" y="30" width="260" height="290" rx="4" fill="#333"/>
+                  <rect x="40" y="60" width="100" height="120" rx="2" fill="#c9a96e" opacity="0.2"/>
+                  <rect x="160" y="60" width="100" height="120" rx="2" fill="#c9a96e" opacity="0.15"/>
+                  <rect x="40" y="200" width="220" height="80" rx="2" fill="#c9a96e" opacity="0.1"/>
+                  <circle cx="90" cy="120" r="25" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+                  <circle cx="210" cy="120" r="25" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="about__badge reveal-scale" data-delay="400">
+              <span class="about__badge-num">10</span>
+              <span class="about__badge-text">лет<br>опыта</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__content reveal-right">
+          <div class="section-label">О компании</div>
+          <h2 class="section-title">Создаём мебель,<br><em>которой гордятся</em></h2>
+          <p class="about__text">
+            Qualager Mebel — это мастерская с душой. Мы проектируем и изготавливаем 
+            мебель на заказ в Караганде с 2014 года. Каждое изделие — результат 
+            диалога с заказчиком, точного замера и кропотливой работы мастеров.
+          </p>
+          <p class="about__text">
+            Мы не делаем «под копирку» — каждый проект уникален. Используем только 
+            качественные материалы: ЛДСП премиум-класса, МДФ, натуральный шпон, массив.
+          </p>
+
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num counter" data-target="450">0</span>
+              <span class="about__stat-plus">+</span>
+              <span class="about__stat-label">проектов<br>выполнено</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num counter" data-target="98">0</span>
+              <span class="about__stat-plus">%</span>
+              <span class="about__stat-label">довольных<br>клиентов</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num counter" data-target="10">0</span>
+              <span class="about__stat-plus">+</span>
+              <span class="about__stat-label">лет<br>на рынке</span>
+            </div>
+          </div>
+
+          <a href="#order" class="btn btn--gold">Обсудить проект</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services section section--dark" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Что мы делаем</div>
+        <h2 class="section-title">Наши <em>услуги</em></h2>
+        <p class="section-desc">Изготавливаем любую корпусную мебель по вашим размерам и пожеланиям</p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="5" y="20" width="50" height="35" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="10" y="25" width="18" height="25" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="32" y="25" width="18" height="25" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="8" y="12" width="44" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="20" cy="37" r="2" fill="currentColor" opacity="0.6"/>
+              <circle cx="40" cy="37" r="2" fill="currentColor" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Кухни</h3>
+          <p class="service-card__text">Проектируем и изготавливаем кухонные гарнитуры любой сложности — от классики до современного минимализма.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="100">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="8" y="5" width="44" height="50" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="30" y1="5" x2="30" y2="55" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+              <rect x="12" y="10" width="14" height="15" rx="1" stroke="currentColor" stroke-width="1"/>
+              <rect x="34" y="10" width="14" height="15" rx="1" stroke="currentColor" stroke-width="1"/>
+              <line x1="8" y1="30" x2="52" y2="30" stroke="currentColor" stroke-width="1.2" opacity="0.4"/>
+              <circle cx="22" cy="32" r="1.5" fill="currentColor" opacity="0.7"/>
+              <circle cx="38" cy="32" r="1.5" fill="currentColor" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Шкафы-купе</h3>
+          <p class="service-card__text">Раздвижные системы под любой проём. Зеркала, ДСП, стекло — подберём наполнение под ваши нужды.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="200">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="5" y="5" width="50" height="50" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="12" y="12" width="16" height="36" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="32" y="12" width="16" height="36" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="15" y="15" width="10" height="8" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <rect x="35" y="15" width="10" height="8" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <line x1="15" y1="28" x2="45" y2="28" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+              <line x1="15" y1="36" x2="45" y2="36" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Гардеробные</h3>
+          <p class="service-card__text">Проектируем гардеробные комнаты с максимальным использованием пространства. Любые конфигурации.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="300">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="8" y="15" width="44" height="30" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="15" y="20" width="30" height="20" rx="1" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+              <line x1="8" y1="45" x2="52" y2="45" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="18" y1="45" x2="18" y2="52" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="42" y1="45" x2="42" y2="52" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="20" y="22" width="20" height="16" rx="1" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Офисная мебель</h3>
+          <p class="service-card__text">Рабочие столы, тумбы, стеллажи и стойки ресепшн. Создадим рабочее пространство, которое вдохновляет.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="400">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="10" y="10" width="20" height="20" rx="10" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="8" y="30" width="44" height="25" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="15" y="35" width="12" height="15" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="33" y="35" width="12" height="15" rx="1" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M30 10 Q40 15 38 28" stroke="currentColor" stroke-width="1.2" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Детская мебель</h3>
+          <p class="service-card__text">Безопасные и функциональные кровати, столы, шкафы для детских комнат. Яркие решения для маленьких жильцов.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="500">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 60 60" fill="none">
+              <rect x="5" y="5" width="22" height="50" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="33" y="20" width="22" height="35" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="10" y="10" width="12" height="15" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <rect x="10" y="30" width="12" height="20" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <rect x="38" y="25" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <rect x="38" y="40" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+              <line x1="27" y1="30" x2="33" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Прихожие</h3>
+          <p class="service-card__text">Шкафы, вешалки, тумбы и зеркала для прихожей. Умные решения для хранения на любой площади.</p>
+          <div class="service-card__arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card__glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COLOR PALETTE ========== -->
+  <section class="palette section" id="palette">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Выбор материала</div>
+        <h2 class="section-title">Палитры и <em>материалы</em></h2>
+        <p class="section-desc">Широкий выбор цветов, фактур и материалов для воплощения вашего стиля</p>
+      </div>
+
+      <div class="palette__tabs reveal-up" data-delay="200">
+        <button class="palette__tab palette__tab--active" data-cat="ldsp">ЛДСП</button>
+        <button class="palette__tab" data-cat="mdf">МДФ</button>
+        <button class="palette__tab" data-cat="massiv">Массив</button>
+        <button class="palette__tab" data-cat="facade">Фасады</button>
+      </div>
+
+      <!-- ЛДСП -->
+      <div class="palette__grid palette__grid--active" id="cat-ldsp">
+        <div class="palette-swatch reveal-scale" data-delay="0" style="--swatch-color: #F5F0E8;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Ваниль</span>
+            <span class="palette-swatch__code">ЛДСП 101</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="60" style="--swatch-color: #E8DDD0;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Кашемир</span>
+            <span class="palette-swatch__code">ЛДСП 104</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="120" style="--swatch-color: #D4C4A8;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Льён</span>
+            <span class="palette-swatch__code">ЛДСП 108</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="180" style="--swatch-color: #C4A882;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Пшеница</span>
+            <span class="palette-swatch__code">ЛДСП 112</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="240" style="--swatch-color: #8B7355;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Орех</span>
+            <span class="palette-swatch__code">ЛДСП 203</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="300" style="--swatch-color: #6B5040;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Венге</span>
+            <span class="palette-swatch__code">ЛДСП 207</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="360" style="--swatch-color: #3A3028;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Эбеновое дерево</span>
+            <span class="palette-swatch__code">ЛДСП 211</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="420" style="--swatch-color: #E8E8E8;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Белый снег</span>
+            <span class="palette-swatch__code">ЛДСП 301</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="480" style="--swatch-color: #C8C8C8;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Серебро</span>
+            <span class="palette-swatch__code">ЛДСП 305</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="540" style="--swatch-color: #606060;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Графит</span>
+            <span class="palette-swatch__code">ЛДСП 308</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="600" style="--swatch-color: #2A2A2A;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Антрацит</span>
+            <span class="palette-swatch__code">ЛДСП 312</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="660" style="--swatch-color: #A8B8A0;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Шалфей</span>
+            <span class="palette-swatch__code">ЛДСП 405</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- МДФ -->
+      <div class="palette__grid" id="cat-mdf">
+        <div class="palette-swatch reveal-scale" data-delay="0" style="--swatch-color: #FFFFFF;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Белый матовый</span>
+            <span class="palette-swatch__code">МДФ М01</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="60" style="--swatch-color: #F0EDE8;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Молочный</span>
+            <span class="palette-swatch__code">МДФ М02</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="120" style="--swatch-color: #E0D8CC;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Капучино</span>
+            <span class="palette-swatch__code">МДФ М05</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="180" style="--swatch-color: #708090;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Серо-синий</span>
+            <span class="palette-swatch__code">МДФ М12</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="240" style="--swatch-color: #4A5568;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Сланец</span>
+            <span class="palette-swatch__code">МДФ М15</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="300" style="--swatch-color: #2D3748;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Ночной</span>
+            <span class="palette-swatch__code">МДФ М18</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="360" style="--swatch-color: #744210;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Терракота</span>
+            <span class="palette-swatch__code">МДФ М22</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="420" style="--swatch-color: #2F855A;">
+          <div class="palette-swatch__color"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Изумруд</span>
+            <span class="palette-swatch__code">МДФ М28</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Массив -->
+      <div class="palette__grid" id="cat-massiv">
+        <div class="palette-swatch reveal-scale" data-delay="0" style="--swatch-color: #F5DEB3; background-image: repeating-linear-gradient(90deg, transparent, transparent 4px, rgba(139,90,43,.08) 4px, rgba(139,90,43,.08) 5px);">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #F5DEB3, #e8c990 5px, #F5DEB3 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Ясень светлый</span>
+            <span class="palette-swatch__code">Массив ЯС</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="60">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #DEB887, #c89a6a 5px, #DEB887 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Дуб натуральный</span>
+            <span class="palette-swatch__code">Массив ДУБ</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="120">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #8B6914, #7a5c10 5px, #8B6914 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Орех американский</span>
+            <span class="palette-swatch__code">Массив ОР</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="180">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #8B4513, #7d3c10 5px, #8B4513 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Вишня</span>
+            <span class="palette-swatch__code">Массив ВШ</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="240">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #3D2B1F, #311f14 5px, #3D2B1F 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Венге массив</span>
+            <span class="palette-swatch__code">Массив ВГ</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="300">
+          <div class="palette-swatch__color" style="background: repeating-linear-gradient(90deg, #F0E0C0, #e8d4a8 5px, #F0E0C0 10px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Берёза</span>
+            <span class="palette-swatch__code">Массив БР</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Фасады -->
+      <div class="palette__grid" id="cat-facade">
+        <div class="palette-swatch reveal-scale" data-delay="0" style="--swatch-color: #F8F8F8;">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #F8F8F8, #E0E0E0);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Глянец белый</span>
+            <span class="palette-swatch__code">Фасад ГЛ01</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="60">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #1a1a2e, #16213e);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Глянец антрацит</span>
+            <span class="palette-swatch__code">Фасад ГЛ08</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="120">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #C9A96E, #b8904a);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Глянец золото</span>
+            <span class="palette-swatch__code">Фасад ГЛ15</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="180">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #2D6A4F, #1B4332);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Матовый изумруд</span>
+            <span class="palette-swatch__code">Фасад МТ12</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="240">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #E9D8C4, #D4B896); background-image: repeating-linear-gradient(90deg, rgba(139,90,43,0.1), rgba(139,90,43,0.1) 1px, transparent 1px, transparent 8px);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Шпон дуб</span>
+            <span class="palette-swatch__code">Фасад ШП03</span>
+          </div>
+        </div>
+        <div class="palette-swatch reveal-scale" data-delay="300">
+          <div class="palette-swatch__color" style="background: linear-gradient(135deg, #B8C4CC, #8FA3B1);"></div>
+          <div class="palette-swatch__info">
+            <span class="palette-swatch__name">Пластик серый</span>
+            <span class="palette-swatch__code">Фасад ПЛ07</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery section section--dark" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Наши работы</div>
+        <h2 class="section-title">Галерея <em>проектов</em></h2>
+        <p class="section-desc">Реализованные проекты — каждый создан с любовью к деталям</p>
+      </div>
+
+      <div class="gallery__filters reveal-up" data-delay="200">
+        <button class="gallery__filter gallery__filter--active" data-filter="all">Все работы</button>
+        <button class="gallery__filter" data-filter="kitchen">Кухни</button>
+        <button class="gallery__filter" data-filter="wardrobe">Шкафы</button>
+        <button class="gallery__filter" data-filter="bedroom">Спальни</button>
+        <button class="gallery__filter" data-filter="office">Офис</button>
+        <button class="gallery__filter" data-filter="hallway">Прихожие</button>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <!-- Kitchen 1 -->
+        <div class="gallery__item" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #2a1f1a 0%, #4a3525 50%, #3a2a1f 100%);">
+              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="360" height="240" rx="4" fill="#3a2a1f"/>
+                <rect x="30" y="30" width="170" height="100" rx="2" fill="#c9a96e" opacity="0.2"/>
+                <rect x="210" y="30" width="160" height="100" rx="2" fill="#c9a96e" opacity="0.15"/>
+                <rect x="30" y="140" width="340" height="110" rx="2" fill="#c9a96e" opacity="0.1"/>
+                <rect x="40" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
+                <rect x="130" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
+                <rect x="220" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
+                <circle cx="195" cy="180" r="12" stroke="#c9a96e" stroke-width="1.5" opacity="0.6"/>
+                <text x="200" y="295" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Кухня «Классик»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня «Классик»</h3>
+              <p class="gallery__cat">Кухня · Орех + Венге</p>
+              <button class="gallery__zoom" data-idx="0" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe 1 -->
+        <div class="gallery__item gallery__item--tall" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(160deg, #1a1a2a 0%, #2a2a3a 100%);">
+              <svg viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="300" height="460" rx="4" fill="#25253a"/>
+                <line x1="160" y1="10" x2="160" y2="470" stroke="#c9a96e" stroke-width="1" opacity="0.4"/>
+                <rect x="20" y="20" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.08"/>
+                <rect x="170" y="20" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="20" y="230" width="130" height="230" rx="2" fill="#c9a96e" opacity="0.05"/>
+                <rect x="170" y="230" width="130" height="230" rx="2" fill="#c9a96e" opacity="0.05"/>
+                <rect x="40" y="40" width="90" height="150" rx="2" stroke="#c9a96e" stroke-width="0.5" opacity="0.5" fill="none"/>
+                <rect x="190" y="40" width="90" height="150" rx="2" stroke="#c9a96e" stroke-width="0.5" opacity="0.5" fill="none"/>
+                <circle cx="155" cy="340" r="6" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
+                <circle cx="165" cy="340" r="6" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
+                <text x="160" y="465" text-anchor="middle" fill="#c9a96e" font-size="12" opacity="0.7" font-family="serif">Шкаф-купе «Люкс»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Шкаф-купе «Люкс»</h3>
+              <p class="gallery__cat">Шкаф · Зеркало + Антрацит</p>
+              <button class="gallery__zoom" data-idx="1" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom -->
+        <div class="gallery__item" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1f1a2a, #2a2235);">
+              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="380" height="300" rx="4" fill="#251f30"/>
+                <rect x="30" y="40" width="340" height="180" rx="4" fill="#3a3050" opacity="0.6"/>
+                <rect x="40" y="50" width="140" height="160" rx="2" fill="#c9a96e" opacity="0.12"/>
+                <rect x="220" y="50" width="140" height="160" rx="2" fill="#c9a96e" opacity="0.12"/>
+                <rect x="30" y="230" width="340" height="60" rx="2" fill="#2a2038" opacity="0.8"/>
+                <circle cx="90" cy="260" r="15" stroke="#c9a96e" stroke-width="1" opacity="0.5"/>
+                <circle cx="310" cy="260" r="15" stroke="#c9a96e" stroke-width="1" opacity="0.5"/>
+                <text x="200" y="305" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Спальня «Модерн»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня «Модерн»</h3>
+              <p class="gallery__cat">Спальня · МДФ Soft Touch</p>
+              <button class="gallery__zoom" data-idx="2" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kitchen 2 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1a2a1a, #2a3a2a);">
+              <svg viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="580" height="280" rx="4" fill="#1f2f1f"/>
+                <rect x="20" y="20" width="200" height="120" rx="2" fill="#2f855a" opacity="0.2"/>
+                <rect x="230" y="20" width="200" height="120" rx="2" fill="#2f855a" opacity="0.15"/>
+                <rect x="440" y="20" width="150" height="120" rx="2" fill="#2f855a" opacity="0.1"/>
+                <rect x="20" y="150" width="560" height="120" rx="2" fill="#2f855a" opacity="0.08"/>
+                <rect x="30" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
+                <rect x="160" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
+                <rect x="290" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
+                <rect x="420" y="155" width="140" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
+                <text x="300" y="292" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Кухня «Изумруд» · 4.2 метра</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня «Изумруд»</h3>
+              <p class="gallery__cat">Кухня · МДФ Изумруд + Дерево</p>
+              <button class="gallery__zoom" data-idx="3" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office -->
+        <div class="gallery__item" data-category="office">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1a1a1a, #2a2a35);">
+              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="380" height="300" rx="4" fill="#202025"/>
+                <rect x="20" y="40" width="240" height="20" rx="2" fill="#c9a96e" opacity="0.3"/>
+                <rect x="20" y="70" width="340" height="180" rx="4" fill="#2d2d35" opacity="0.9"/>
+                <rect x="30" y="80" width="160" height="160" rx="2" fill="#c9a96e" opacity="0.08"/>
+                <rect x="200" y="80" width="150" height="80" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="200" y="170" width="150" height="70" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="40" y="90" width="140" height="30" rx="1" fill="#c9a96e" opacity="0.2"/>
+                <rect x="40" y="130" width="140" height="15" rx="1" fill="#c9a96e" opacity="0.12"/>
+                <rect x="40" y="155" width="100" height="15" rx="1" fill="#c9a96e" opacity="0.12"/>
+                <text x="200" y="305" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Офис «Premium»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Офис «Premium»</h3>
+              <p class="gallery__cat">Офис · ЛДСП + Металл</p>
+              <button class="gallery__zoom" data-idx="4" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hallway -->
+        <div class="gallery__item" data-category="hallway">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #2a1f10, #3a2f20);">
+              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="380" height="300" rx="4" fill="#2a2010"/>
+                <rect x="20" y="10" width="80" height="290" rx="2" fill="#c9a96e" opacity="0.15"/>
+                <rect x="110" y="60" width="80" height="240" rx="2" fill="#c9a96e" opacity="0.1"/>
+                <rect x="200" y="10" width="170" height="290" rx="2" fill="#c9a96e" opacity="0.08"/>
+                <rect x="30" y="20" width="60" height="80" rx="1" fill="#8B6914" opacity="0.4"/>
+                <rect x="30" y="110" width="60" height="100" rx="1" fill="#8B6914" opacity="0.4"/>
+                <rect x="30" y="220" width="60" height="70" rx="1" fill="#8B6914" opacity="0.4"/>
+                <circle cx="95" cy="150" r="8" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+                <text x="200" y="308" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Прихожая «Уют»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Прихожая «Уют»</h3>
+              <p class="gallery__cat">Прихожая · Орех + Зеркало</p>
+              <button class="gallery__zoom" data-idx="5" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe 2 -->
+        <div class="gallery__item" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1f1f1f, #2a2a2a);">
+              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="380" height="300" rx="4" fill="#222"/>
+                <rect x="20" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="140" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="260" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="25" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
+                <rect x="145" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
+                <rect x="265" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
+                <rect x="25" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
+                <rect x="145" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
+                <rect x="265" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
+                <text x="200" y="308" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Гардеробная «Elite»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Гардеробная «Elite»</h3>
+              <p class="gallery__cat">Гардеробная · Антрацит + Золото</p>
+              <button class="gallery__zoom" data-idx="6" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom 2 -->
+        <div class="gallery__item gallery__item--tall" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <div class="gallery__placeholder" style="background: linear-gradient(160deg, #1a1520, #25203a);">
+              <svg viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="300" height="460" rx="4" fill="#201a30"/>
+                <rect x="20" y="20" width="280" height="220" rx="3" fill="#3a3050" opacity="0.5"/>
+                <rect x="30" y="30" width="260" height="200" rx="2" fill="#c9a96e" opacity="0.06"/>
+                <rect x="20" y="250" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.1"/>
+                <rect x="160" y="250" width="140" height="200" rx="2" fill="#c9a96e" opacity="0.08"/>
+                <rect x="30" y="260" width="110" height="50" rx="1" fill="#c9a96e" opacity="0.2"/>
+                <circle cx="160" cy="130" r="30" stroke="#c9a96e" stroke-width="1" opacity="0.3"/>
+                <text x="160" y="468" text-anchor="middle" fill="#c9a96e" font-size="12" opacity="0.8" font-family="serif">Детская «Звёздная»</text>
+              </svg>
+            </div>
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Детская «Звёздная»</h3>
+              <p class="gallery__cat">Детская · МДФ + Soft Touch</p>
+              <button class="gallery__zoom" data-idx="7" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">✕</button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="Предыдущий">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="lightbox__next" id="lightboxNext" aria-label="Следующий">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="lightbox__content" id="lightboxContent"></div>
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Как мы работаем</div>
+        <h2 class="section-title">Процесс <em>создания</em></h2>
+        <p class="section-desc">От первого звонка до установки — прозрачно и в срок</p>
+      </div>
+
+      <div class="process__timeline">
+        <div class="process__step reveal-left" data-delay="0">
+          <div class="process__step-num">01</div>
+          <div class="process__step-content">
+            <div class="process__step-icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="process__step-title">Замер и консультация</h3>
+            <p class="process__step-desc">Выезжаем к вам, замеряем пространство, обсуждаем пожелания и бюджет. Бесплатно.</p>
+          </div>
+          <div class="process__step-line"></div>
+        </div>
+
+        <div class="process__step reveal-right" data-delay="150">
+          <div class="process__step-num">02</div>
+          <div class="process__step-content">
+            <div class="process__step-icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="8" y="8" width="32" height="32" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M15 18h18M15 24h12M15 30h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="process__step-title">Дизайн-проект</h3>
+            <p class="process__step-desc">Разрабатываем 3D-визуализацию. Вы видите результат до начала производства и можете вносить правки.</p>
+          </div>
+          <div class="process__step-line"></div>
+        </div>
+
+        <div class="process__step reveal-left" data-delay="300">
+          <div class="process__step-num">03</div>
+          <div class="process__step-content">
+            <div class="process__step-icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="14" width="36" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M18 14V10M30 14V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="24" cy="26" r="4" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="process__step-title">Производство</h3>
+            <p class="process__step-desc">Изготавливаем мебель на нашем производстве в Караганде. Точно по чертежам, в оговорённые сроки.</p>
+          </div>
+          <div class="process__step-line"></div>
+        </div>
+
+        <div class="process__step reveal-right" data-delay="450">
+          <div class="process__step-num">04</div>
+          <div class="process__step-content">
+            <div class="process__step-icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M8 40V20l16-12 16 12v20H8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <rect x="18" y="28" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="process__step-title">Доставка и установка</h3>
+            <p class="process__step-desc">Доставляем и собираем мебель «под ключ». Убираем за собой. Гарантия 2 года на все изделия.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ORDER FORM ========== -->
+  <section class="order section section--dark" id="order">
+    <div class="container">
+      <div class="order__grid">
+        <div class="order__info reveal-left">
+          <div class="section-label">Начни сейчас</div>
+          <h2 class="section-title">Оставьте <em>заявку</em></h2>
+          <p class="order__desc">
+            Расскажите нам о своём проекте — мы свяжемся в течение часа, 
+            ответим на все вопросы и предложим варианты.
+          </p>
+
+          <div class="order__features">
+            <div class="order__feature">
+              <div class="order__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Бесплатный замер и консультация</span>
+            </div>
+            <div class="order__feature">
+              <div class="order__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span>Ответ в течение 1 часа</span>
+            </div>
+            <div class="order__feature">
+              <div class="order__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Гарантия 2 года на все изделия</span>
+            </div>
+            <div class="order__feature">
+              <div class="order__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Установка «под ключ» включена</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="order__form-wrap reveal-right">
+          <form class="order-form" id="orderForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="formName" name="name" class="form-input" placeholder=" " required minlength="2">
+              <label for="formName" class="form-label">Ваше имя</label>
+              <div class="form-line"></div>
+              <span class="form-error">Пожалуйста, введите имя</span>
+            </div>
+
+            <div class="form-group">
+              <input type="tel" id="formPhone" name="phone" class="form-input" placeholder=" " required>
+              <label for="formPhone" class="form-label">Номер телефона</label>
+              <div class="form-line"></div>
+              <span class="form-error">Введите корректный номер</span>
+            </div>
+
+            <div class="form-group form-group--select">
+              <select id="formType" name="type" class="form-input form-select" required>
+                <option value="" disabled selected></option>
+                <option value="kitchen">Кухня</option>
+                <option value="wardrobe">Шкаф-купе</option>
+                <option value="dressing">Гардеробная</option>
+                <option value="office">Офисная мебель</option>
+                <option value="kids">Детская мебель</option>
+                <option value="hallway">Прихожая</option>
+                <option value="other">Другое</option>
+              </select>
+              <label for="formType" class="form-label">Тип мебели</label>
+              <div class="form-line"></div>
+              <div class="form-select-arrow">
+                <svg viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="formMessage" name="message" class="form-input form-textarea" placeholder=" " rows="4"></textarea>
+              <label for="formMessage" class="form-label">Ваши пожелания</label>
+              <div class="form-line"></div>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--full btn--lg form-submit" id="formSubmit">
+              <span class="form-submit__text">Отправить заявку</span>
+              <span class="form-submit__icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="ripple-container"></div>
+            </button>
+          </form>
+
+          <!-- Success state -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success__icon">
+              <svg viewBox="0 0 60 60" fill="none">
+                <circle cx="30" cy="30" r="28" stroke="#c9a96e" stroke-width="1.5"/>
+                <path d="M18 30l8 8 16-16" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Заявка отправлена!</h3>
+            <p>Мы свяжемся с вами в течение часа.<br>Спасибо за доверие!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT & MAP ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Где нас найти</div>
+        <h2 class="section-title">Контакты и <em>адрес</em></h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info reveal-left">
+          <div class="contact__item">
+            <div class="contact__item-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div class="contact__item-content">
+              <span class="contact__item-label">Адрес</span>
+              <span class="contact__item-value">г. Караганда, ул. Ерубаева, 52<br>Мебельный центр «Мебель+»</span>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="contact__item-content">
+              <span class="contact__item-label">Телефон</span>
+              <a href="tel:+77001234567" class="contact__item-value contact__item-link">+7 (700) 123-45-67</a>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div class="contact__item-content">
+              <span class="contact__item-label">Email</span>
+              <a href="mailto:info@qualager.kz" class="contact__item-value contact__item-link">info@qualager.kz</a>
+            </div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__item-icon">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div class="contact__item-content">
+              <span class="contact__item-label">Режим работы</span>
+              <span class="contact__item-value">Пн–Пт: 9:00 – 18:00<br>Сб: 10:00 – 16:00 · Вс: выходной</span>
+            </div>
+          </div>
+
+          <div class="contact__socials">
+            <a href="#" class="contact__social" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke="currentColor" stroke-width="1.5"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+            <a href="#" class="contact__social" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#" class="contact__social" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__map reveal-right">
+          <div class="contact__map-wrap">
+            <iframe
+              src="https://2gis.kz/karaganda/geo/70000001059565591/73.095604%2C49.788498?m=73.095604%2C49.788498%2F14"
+              width="100%"
+              height="100%"
+              frameborder="0"
+              allowfullscreen
+              title="Qualager Mebel на карте Карагандa"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="#hero" class="footer__logo">
+              <span class="header__logo-q">Q</span>ualager
+              <span class="header__logo-accent"> Mebel</span>
+            </a>
+            <p class="footer__tagline">Мебель на заказ — воплощаем ваши идеи в жизнь с 2014 года.</p>
+            <div class="footer__socials">
+              <a href="#" class="contact__social" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke="currentColor" stroke-width="1.5"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </a>
+              <a href="#" class="contact__social" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="#" class="contact__social" aria-label="Telegram">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__nav-col">
+            <h4 class="footer__col-title">Навигация</h4>
+            <nav class="footer__links">
+              <a href="#about" class="footer__link">О компании</a>
+              <a href="#services" class="footer__link">Услуги</a>
+              <a href="#palette" class="footer__link">Материалы</a>
+              <a href="#gallery" class="footer__link">Галерея</a>
+              <a href="#process" class="footer__link">Процесс</a>
+              <a href="#order" class="footer__link">Заявка</a>
+            </nav>
+          </div>
+
+          <div class="footer__nav-col">
+            <h4 class="footer__col-title">Услуги</h4>
+            <nav class="footer__links">
+              <a href="#services" class="footer__link">Кухни на заказ</a>
+              <a href="#services" class="footer__link">Шкафы-купе</a>
+              <a href="#services" class="footer__link">Гардеробные</a>
+              <a href="#services" class="footer__link">Офисная мебель</a>
+              <a href="#services" class="footer__link">Детская мебель</a>
+              <a href="#services" class="footer__link">Прихожие</a>
+            </nav>
+          </div>
+
+          <div class="footer__contact-col">
+            <h4 class="footer__col-title">Контакты</h4>
+            <p class="footer__contact-item">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M8 1a4.5 4.5 0 100 9 4.5 4.5 0 000-9zM8 14s-6-3.5-6-7a6 6 0 0112 0c0 3.5-6 7-6 7z" stroke="currentColor" stroke-width="1"/></svg>
+              г. Карагандa, ул. Ерубаева, 52
+            </p>
+            <p class="footer__contact-item">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M2 3h12a1 1 0 011 1v8a1 1 0 01-1 1H2a1 1 0 01-1-1V4a1 1 0 011-1zM1 4l7 5 7-5" stroke="currentColor" stroke-width="1"/></svg>
+              info@qualager.kz
+            </p>
+            <p class="footer__contact-item">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M14.5 10.8l-3-1.5-1.5 1.5C8 10 6 8 5.2 6L6.7 4.5 5.2 1.5 2 1C1.4 3.5 2.4 9.5 6.5 13.5c4 4 10 5 12.5 4.5L14.5 10.8z" stroke="currentColor" stroke-width="1"/></svg>
+              +7 (700) 123-45-67
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copy">© 2024 Qualager Mebel. Все права защищены.</p>
+        <p class="footer__made">Мебель с душой · Карагандa, Казахстан</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

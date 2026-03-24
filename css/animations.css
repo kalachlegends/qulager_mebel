@@ -1,0 +1,459 @@
+/* ================================================
+   QUALAGER MEBEL — Animations
+   ================================================ */
+
+/* ---- Keyframes ---- */
+
+@keyframes preloaderPulse {
+  0%, 100% { opacity: 1; text-shadow: 0 0 30px rgba(201,169,110,0.6); }
+  50%       { opacity: 0.4; text-shadow: none; }
+}
+
+@keyframes preloaderLine {
+  to { width: 160px; }
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scrollLine {
+  0%   { transform: scaleY(0); transform-origin: top; opacity: 1; }
+  50%  { transform: scaleY(1); transform-origin: top; opacity: 1; }
+  51%  { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+  100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+}
+
+@keyframes decoFloat {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  33%       { transform: translateY(-20px) translateX(10px); }
+  66%       { transform: translateY(10px) translateX(-8px); }
+}
+
+@keyframes decoRotate {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes successPop {
+  0%   { transform: scale(0) rotate(-10deg); opacity: 0; }
+  60%  { transform: scale(1.2) rotate(5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes heroTitleChar {
+  from {
+    opacity: 0;
+    transform: translateY(40px) skewY(4deg);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) skewY(0deg);
+    filter: blur(0);
+  }
+}
+
+@keyframes particleDrift {
+  0%   { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 0.7; }
+  90%  { opacity: 0.3; }
+  100% { transform: translateY(-120vh) translateX(var(--drift, 0)) rotate(360deg); opacity: 0; }
+}
+
+@keyframes goldShimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes counterBounce {
+  0%, 100% { transform: translateY(0); }
+  30%       { transform: translateY(-6px); }
+}
+
+@keyframes borderGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(201,169,110,0.1); }
+  50%       { box-shadow: 0 0 40px rgba(201,169,110,0.25); }
+}
+
+@keyframes floatingLabel {
+  from {
+    top: 12px;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+  }
+  to {
+    top: -14px;
+    font-size: 0.7rem;
+    color: var(--gold);
+  }
+}
+
+/* ---- Scroll Reveal Base States ---- */
+
+.reveal-up,
+.reveal-left,
+.reveal-right,
+.reveal-scale {
+  opacity: 0;
+  transition-property: opacity, transform, filter;
+  transition-duration: 0.8s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-up {
+  transform: translateY(40px);
+}
+
+.reveal-left {
+  transform: translateX(-50px);
+}
+
+.reveal-right {
+  transform: translateX(50px);
+}
+
+.reveal-scale {
+  transform: scale(0.88);
+  filter: blur(2px);
+}
+
+/* Visible State (added by JS IntersectionObserver) */
+.reveal-up.visible,
+.reveal-left.visible,
+.reveal-right.visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.reveal-scale.visible {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+}
+
+/* ---- Hero Title Animation ---- */
+.hero__title-line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero__title-line .char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px) skewY(3deg);
+  filter: blur(3px);
+  transition:
+    opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    filter 0.5s ease;
+}
+
+.hero__title-line .char.visible {
+  opacity: 1;
+  transform: translateY(0) skewY(0);
+  filter: blur(0);
+}
+
+/* ---- Hero subtitle & desc stagger ---- */
+.hero__subtitle,
+.hero__desc,
+.hero__actions {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.hero__subtitle.visible,
+.hero__desc.visible,
+.hero__actions.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- Service card hover 3D tilt ---- */
+.service-card {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* ---- Gallery item reveal ---- */
+.gallery__item {
+  transition:
+    opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gallery__item.gallery--hide {
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+}
+
+/* ---- Palette swatch stagger ---- */
+.palette-swatch {
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+    filter 0.5s ease,
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+/* ---- Counter animation ---- */
+.counter.done {
+  animation: counterBounce 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ---- Shimmer text effect ---- */
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--gold) 0%,
+    var(--gold-light) 40%,
+    var(--gold) 60%,
+    var(--gold-light) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: goldShimmer 3s linear infinite;
+}
+
+/* ---- Process step line draw ---- */
+.process__step-line {
+  transform-origin: top;
+  transform: scaleY(0);
+  transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.process__step.visible .process__step-line {
+  transform: scaleY(1);
+}
+
+/* ---- Navbar link underline ---- */
+.header__link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.header__link:hover::after,
+.header__link.active::after {
+  width: 100%;
+}
+
+/* ---- Scroll progress bar ---- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light));
+  z-index: 9999;
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.1s linear;
+}
+
+/* ---- Active nav link ---- */
+.header__link.active {
+  color: var(--gold);
+}
+
+/* ---- Lightbox animation ---- */
+.lightbox__content {
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+}
+
+.lightbox.open .lightbox__content {
+  animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ---- Form input focus ring ---- */
+.form-input:focus {
+  caret-color: var(--gold);
+}
+
+/* ---- Section divider line ---- */
+.section-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 20px auto;
+}
+
+/* ---- Particles ---- */
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: particleDrift var(--duration, 12s) linear var(--delay, 0s) infinite;
+}
+
+/* ---- Hover glow for logo ---- */
+.header__logo {
+  transition: text-shadow 0.4s ease, color 0.35s ease;
+}
+
+.header__logo:hover {
+  text-shadow: 0 0 30px rgba(201,169,110,0.3);
+}
+
+/* ---- Pulse ring for about badge ---- */
+.about__badge::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: calc(var(--radius-md) + 4px);
+  border: 1px solid rgba(201,169,110,0.4);
+  animation: borderGlow 3s ease-in-out infinite;
+}
+
+/* ---- Mobile nav link slide-in ---- */
+.mobile-nav__link {
+  transition: color 0.3s ease, transform 0.3s ease;
+  transform: translateY(20px);
+  opacity: 0;
+}
+
+.mobile-nav.open .mobile-nav__link {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-nav.open .mobile-nav__link:nth-child(1) { transition-delay: 0.05s; }
+.mobile-nav.open .mobile-nav__link:nth-child(2) { transition-delay: 0.1s; }
+.mobile-nav.open .mobile-nav__link:nth-child(3) { transition-delay: 0.15s; }
+.mobile-nav.open .mobile-nav__link:nth-child(4) { transition-delay: 0.2s; }
+.mobile-nav.open .mobile-nav__link:nth-child(5) { transition-delay: 0.25s; }
+.mobile-nav.open .mobile-nav__link:nth-child(6) { transition-delay: 0.3s; }
+.mobile-nav.open .mobile-nav__cta  { transition-delay: 0.35s; opacity: 1; transform: translateY(0); }
+
+.mobile-nav__cta {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ---- Hero parallax inner ---- */
+.hero__bg {
+  transition: none;
+}
+
+/* ---- Section header line ---- */
+.section-header::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+  margin: 20px auto 0;
+  opacity: 0.4;
+}
+
+/* ---- Service card number reveal ---- */
+.service-card::after {
+  content: attr(data-num);
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: var(--gold);
+  opacity: 0.05;
+  line-height: 1;
+  pointer-events: none;
+  transition: opacity var(--transition);
+}
+
+.service-card:hover::after {
+  opacity: 0.08;
+}
+
+/* ---- Contact item hover ---- */
+.contact__item {
+  transition: transform 0.3s ease;
+}
+
+.contact__item:hover {
+  transform: translateX(4px);
+}
+
+/* ---- Map filter ---- */
+.contact__map-wrap iframe {
+  transition: filter 0.5s ease;
+}
+
+.contact__map-wrap:hover iframe {
+  filter: grayscale(0%) invert(0%) brightness(1) contrast(1);
+}
