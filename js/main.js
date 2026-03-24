@@ -457,12 +457,22 @@ function initHeroAnimation() {
     currentIdx = idx;
 
     const item      = visible[idx];
+    const imgEl     = item.querySelector('.gallery__img');
     const placeholder = item.querySelector('.gallery__placeholder');
     const title     = item.querySelector('.gallery__title')?.textContent || '';
     const cat       = item.querySelector('.gallery__cat')?.textContent || '';
 
     content.innerHTML = '';
-    if (placeholder) {
+    if (imgEl) {
+      const img = document.createElement('img');
+      img.src = imgEl.src;
+      img.alt = imgEl.alt;
+      img.style.maxWidth = '90vw';
+      img.style.maxHeight = '80vh';
+      img.style.borderRadius = '12px';
+      img.style.objectFit = 'contain';
+      content.appendChild(img);
+    } else if (placeholder) {
       const clone = placeholder.cloneNode(true);
       clone.style.width  = '70vw';
       clone.style.maxWidth = '800px';

@@ -7,7 +7,7 @@
   <title>Qualager Mebel — Мебель на заказ в Караганде</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
 </head>
@@ -98,6 +98,351 @@
     <div class="hero__deco hero__deco--1"></div>
     <div class="hero__deco hero__deco--2"></div>
     <div class="hero__deco hero__deco--3"></div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery section section--dark" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Наши работы</div>
+        <h2 class="section-title">Галерея <em>проектов</em></h2>
+        <p class="section-desc">Реализованные проекты — каждый создан с любовью к деталям</p>
+      </div>
+
+      <div class="gallery__filters reveal-up" data-delay="200">
+        <button class="gallery__filter gallery__filter--active" data-filter="all">Все работы</button>
+        <button class="gallery__filter" data-filter="kitchen">Кухни</button>
+        <button class="gallery__filter" data-filter="wardrobe">Шкафы</button>
+        <button class="gallery__filter" data-filter="bedroom">Спальни</button>
+        <button class="gallery__filter" data-filter="office">Офис</button>
+        <button class="gallery__filter" data-filter="hallway">Прихожие</button>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid">
+
+        <!-- Kitchen r01 -->
+        <div class="gallery__item" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r01.jpg" alt="Кухня 1" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня 1</h3>
+              <p class="gallery__cat">Кухня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kitchen r02 -->
+        <div class="gallery__item gallery__item--tall" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r02.jpg" alt="Кухня 2" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня 2</h3>
+              <p class="gallery__cat">Кухня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kitchen r03 -->
+        <div class="gallery__item" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r03.jpg" alt="Кухня 3" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня 3</h3>
+              <p class="gallery__cat">Кухня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kitchen r04 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r04.jpg" alt="Кухня 4" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня 4</h3>
+              <p class="gallery__cat">Кухня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kitchen r05 -->
+        <div class="gallery__item" data-category="kitchen">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r05.jpg" alt="Кухня 5" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Кухня 5</h3>
+              <p class="gallery__cat">Кухня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe r06 -->
+        <div class="gallery__item" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r06.jpg" alt="Шкаф 1" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Шкаф 1</h3>
+              <p class="gallery__cat">Шкаф</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe r07 - tall -->
+        <div class="gallery__item gallery__item--tall" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r07.jpg" alt="Шкаф 2" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Шкаф 2</h3>
+              <p class="gallery__cat">Шкаф</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe r08 -->
+        <div class="gallery__item" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r08.jpg" alt="Шкаф 3" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Шкаф 3</h3>
+              <p class="gallery__cat">Шкаф</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wardrobe r09 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="wardrobe">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r09.jpg" alt="Шкаф 4" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Шкаф 4</h3>
+              <p class="gallery__cat">Шкаф</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom r10 -->
+        <div class="gallery__item" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r10.jpg" alt="Спальня 1" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня 1</h3>
+              <p class="gallery__cat">Спальня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom r11 - tall -->
+        <div class="gallery__item gallery__item--tall" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r11.jpg" alt="Спальня 2" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня 2</h3>
+              <p class="gallery__cat">Спальня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom r12 -->
+        <div class="gallery__item" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r12.jpg" alt="Спальня 3" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня 3</h3>
+              <p class="gallery__cat">Спальня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom r13 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r13.jpg" alt="Спальня 4" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня 4</h3>
+              <p class="gallery__cat">Спальня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bedroom r14 -->
+        <div class="gallery__item" data-category="bedroom">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r14.jpg" alt="Спальня 5" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Спальня 5</h3>
+              <p class="gallery__cat">Спальня</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office r15 -->
+        <div class="gallery__item" data-category="office">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r15.jpg" alt="Офис 1" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Офис 1</h3>
+              <p class="gallery__cat">Офис</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office r16 - tall -->
+        <div class="gallery__item gallery__item--tall" data-category="office">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r16.jpg" alt="Офис 2" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Офис 2</h3>
+              <p class="gallery__cat">Офис</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office r17 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="office">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r17.jpg" alt="Офис 3" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Офис 3</h3>
+              <p class="gallery__cat">Офис</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office r18 -->
+        <div class="gallery__item" data-category="office">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r18.jpg" alt="Офис 4" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Офис 4</h3>
+              <p class="gallery__cat">Офис</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hallway r19 -->
+        <div class="gallery__item" data-category="hallway">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r19.jpg" alt="Прихожая 1" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Прихожая 1</h3>
+              <p class="gallery__cat">Прихожая</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hallway r20 - tall -->
+        <div class="gallery__item gallery__item--tall" data-category="hallway">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r20.jpg" alt="Прихожая 2" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Прихожая 2</h3>
+              <p class="gallery__cat">Прихожая</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hallway r21 -->
+        <div class="gallery__item" data-category="hallway">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r21.jpg" alt="Прихожая 3" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Прихожая 3</h3>
+              <p class="gallery__cat">Прихожая</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hallway r22 - wide -->
+        <div class="gallery__item gallery__item--wide" data-category="hallway">
+          <div class="gallery__item-inner">
+            <img src="img/gallery/r22.jpg" alt="Прихожая 4" class="gallery__img" loading="lazy">
+            <div class="gallery__overlay">
+              <h3 class="gallery__title">Прихожая 4</h3>
+              <p class="gallery__cat">Прихожая</p>
+              <button class="gallery__zoom" aria-label="Открыть">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">✕</button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="Предыдущий">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="lightbox__next" id="lightboxNext" aria-label="Следующий">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="lightbox__content" id="lightboxContent"></div>
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
   </section>
 
   <!-- ========== ABOUT ========== -->
@@ -561,253 +906,6 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ========== GALLERY ========== -->
-  <section class="gallery section section--dark" id="gallery">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label">Наши работы</div>
-        <h2 class="section-title">Галерея <em>проектов</em></h2>
-        <p class="section-desc">Реализованные проекты — каждый создан с любовью к деталям</p>
-      </div>
-
-      <div class="gallery__filters reveal-up" data-delay="200">
-        <button class="gallery__filter gallery__filter--active" data-filter="all">Все работы</button>
-        <button class="gallery__filter" data-filter="kitchen">Кухни</button>
-        <button class="gallery__filter" data-filter="wardrobe">Шкафы</button>
-        <button class="gallery__filter" data-filter="bedroom">Спальни</button>
-        <button class="gallery__filter" data-filter="office">Офис</button>
-        <button class="gallery__filter" data-filter="hallway">Прихожие</button>
-      </div>
-
-      <div class="gallery__grid" id="galleryGrid">
-        <!-- Kitchen 1 -->
-        <div class="gallery__item" data-category="kitchen">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #2a1f1a 0%, #4a3525 50%, #3a2a1f 100%);">
-              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="20" y="20" width="360" height="240" rx="4" fill="#3a2a1f"/>
-                <rect x="30" y="30" width="170" height="100" rx="2" fill="#c9a96e" opacity="0.2"/>
-                <rect x="210" y="30" width="160" height="100" rx="2" fill="#c9a96e" opacity="0.15"/>
-                <rect x="30" y="140" width="340" height="110" rx="2" fill="#c9a96e" opacity="0.1"/>
-                <rect x="40" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
-                <rect x="130" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
-                <rect x="220" y="145" width="80" height="95" rx="1" fill="#8B6914" opacity="0.4"/>
-                <circle cx="195" cy="180" r="12" stroke="#c9a96e" stroke-width="1.5" opacity="0.6"/>
-                <text x="200" y="295" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Кухня «Классик»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Кухня «Классик»</h3>
-              <p class="gallery__cat">Кухня · Орех + Венге</p>
-              <button class="gallery__zoom" data-idx="0" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Wardrobe 1 -->
-        <div class="gallery__item gallery__item--tall" data-category="wardrobe">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(160deg, #1a1a2a 0%, #2a2a3a 100%);">
-              <svg viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="300" height="460" rx="4" fill="#25253a"/>
-                <line x1="160" y1="10" x2="160" y2="470" stroke="#c9a96e" stroke-width="1" opacity="0.4"/>
-                <rect x="20" y="20" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.08"/>
-                <rect x="170" y="20" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="20" y="230" width="130" height="230" rx="2" fill="#c9a96e" opacity="0.05"/>
-                <rect x="170" y="230" width="130" height="230" rx="2" fill="#c9a96e" opacity="0.05"/>
-                <rect x="40" y="40" width="90" height="150" rx="2" stroke="#c9a96e" stroke-width="0.5" opacity="0.5" fill="none"/>
-                <rect x="190" y="40" width="90" height="150" rx="2" stroke="#c9a96e" stroke-width="0.5" opacity="0.5" fill="none"/>
-                <circle cx="155" cy="340" r="6" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
-                <circle cx="165" cy="340" r="6" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
-                <text x="160" y="465" text-anchor="middle" fill="#c9a96e" font-size="12" opacity="0.7" font-family="serif">Шкаф-купе «Люкс»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Шкаф-купе «Люкс»</h3>
-              <p class="gallery__cat">Шкаф · Зеркало + Антрацит</p>
-              <button class="gallery__zoom" data-idx="1" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bedroom -->
-        <div class="gallery__item" data-category="bedroom">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1f1a2a, #2a2235);">
-              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="380" height="300" rx="4" fill="#251f30"/>
-                <rect x="30" y="40" width="340" height="180" rx="4" fill="#3a3050" opacity="0.6"/>
-                <rect x="40" y="50" width="140" height="160" rx="2" fill="#c9a96e" opacity="0.12"/>
-                <rect x="220" y="50" width="140" height="160" rx="2" fill="#c9a96e" opacity="0.12"/>
-                <rect x="30" y="230" width="340" height="60" rx="2" fill="#2a2038" opacity="0.8"/>
-                <circle cx="90" cy="260" r="15" stroke="#c9a96e" stroke-width="1" opacity="0.5"/>
-                <circle cx="310" cy="260" r="15" stroke="#c9a96e" stroke-width="1" opacity="0.5"/>
-                <text x="200" y="305" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Спальня «Модерн»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Спальня «Модерн»</h3>
-              <p class="gallery__cat">Спальня · МДФ Soft Touch</p>
-              <button class="gallery__zoom" data-idx="2" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kitchen 2 - wide -->
-        <div class="gallery__item gallery__item--wide" data-category="kitchen">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1a2a1a, #2a3a2a);">
-              <svg viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="580" height="280" rx="4" fill="#1f2f1f"/>
-                <rect x="20" y="20" width="200" height="120" rx="2" fill="#2f855a" opacity="0.2"/>
-                <rect x="230" y="20" width="200" height="120" rx="2" fill="#2f855a" opacity="0.15"/>
-                <rect x="440" y="20" width="150" height="120" rx="2" fill="#2f855a" opacity="0.1"/>
-                <rect x="20" y="150" width="560" height="120" rx="2" fill="#2f855a" opacity="0.08"/>
-                <rect x="30" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
-                <rect x="160" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
-                <rect x="290" y="155" width="120" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
-                <rect x="420" y="155" width="140" height="105" rx="1" fill="#2F855A" opacity="0.3"/>
-                <text x="300" y="292" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Кухня «Изумруд» · 4.2 метра</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Кухня «Изумруд»</h3>
-              <p class="gallery__cat">Кухня · МДФ Изумруд + Дерево</p>
-              <button class="gallery__zoom" data-idx="3" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Office -->
-        <div class="gallery__item" data-category="office">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1a1a1a, #2a2a35);">
-              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="380" height="300" rx="4" fill="#202025"/>
-                <rect x="20" y="40" width="240" height="20" rx="2" fill="#c9a96e" opacity="0.3"/>
-                <rect x="20" y="70" width="340" height="180" rx="4" fill="#2d2d35" opacity="0.9"/>
-                <rect x="30" y="80" width="160" height="160" rx="2" fill="#c9a96e" opacity="0.08"/>
-                <rect x="200" y="80" width="150" height="80" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="200" y="170" width="150" height="70" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="40" y="90" width="140" height="30" rx="1" fill="#c9a96e" opacity="0.2"/>
-                <rect x="40" y="130" width="140" height="15" rx="1" fill="#c9a96e" opacity="0.12"/>
-                <rect x="40" y="155" width="100" height="15" rx="1" fill="#c9a96e" opacity="0.12"/>
-                <text x="200" y="305" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Офис «Premium»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Офис «Premium»</h3>
-              <p class="gallery__cat">Офис · ЛДСП + Металл</p>
-              <button class="gallery__zoom" data-idx="4" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Hallway -->
-        <div class="gallery__item" data-category="hallway">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #2a1f10, #3a2f20);">
-              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="380" height="300" rx="4" fill="#2a2010"/>
-                <rect x="20" y="10" width="80" height="290" rx="2" fill="#c9a96e" opacity="0.15"/>
-                <rect x="110" y="60" width="80" height="240" rx="2" fill="#c9a96e" opacity="0.1"/>
-                <rect x="200" y="10" width="170" height="290" rx="2" fill="#c9a96e" opacity="0.08"/>
-                <rect x="30" y="20" width="60" height="80" rx="1" fill="#8B6914" opacity="0.4"/>
-                <rect x="30" y="110" width="60" height="100" rx="1" fill="#8B6914" opacity="0.4"/>
-                <rect x="30" y="220" width="60" height="70" rx="1" fill="#8B6914" opacity="0.4"/>
-                <circle cx="95" cy="150" r="8" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
-                <text x="200" y="308" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Прихожая «Уют»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Прихожая «Уют»</h3>
-              <p class="gallery__cat">Прихожая · Орех + Зеркало</p>
-              <button class="gallery__zoom" data-idx="5" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Wardrobe 2 -->
-        <div class="gallery__item" data-category="wardrobe">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(135deg, #1f1f1f, #2a2a2a);">
-              <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="380" height="300" rx="4" fill="#222"/>
-                <rect x="20" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="140" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="260" y="20" width="110" height="280" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="25" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
-                <rect x="145" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
-                <rect x="265" y="25" width="100" height="130" rx="1" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" fill="none"/>
-                <rect x="25" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
-                <rect x="145" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
-                <rect x="265" y="165" width="100" height="130" rx="1" fill="#c9a96e" opacity="0.12"/>
-                <text x="200" y="308" text-anchor="middle" fill="#c9a96e" font-size="13" opacity="0.8" font-family="serif">Гардеробная «Elite»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Гардеробная «Elite»</h3>
-              <p class="gallery__cat">Гардеробная · Антрацит + Золото</p>
-              <button class="gallery__zoom" data-idx="6" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bedroom 2 -->
-        <div class="gallery__item gallery__item--tall" data-category="bedroom">
-          <div class="gallery__item-inner">
-            <div class="gallery__placeholder" style="background: linear-gradient(160deg, #1a1520, #25203a);">
-              <svg viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="10" y="10" width="300" height="460" rx="4" fill="#201a30"/>
-                <rect x="20" y="20" width="280" height="220" rx="3" fill="#3a3050" opacity="0.5"/>
-                <rect x="30" y="30" width="260" height="200" rx="2" fill="#c9a96e" opacity="0.06"/>
-                <rect x="20" y="250" width="130" height="200" rx="2" fill="#c9a96e" opacity="0.1"/>
-                <rect x="160" y="250" width="140" height="200" rx="2" fill="#c9a96e" opacity="0.08"/>
-                <rect x="30" y="260" width="110" height="50" rx="1" fill="#c9a96e" opacity="0.2"/>
-                <circle cx="160" cy="130" r="30" stroke="#c9a96e" stroke-width="1" opacity="0.3"/>
-                <text x="160" y="468" text-anchor="middle" fill="#c9a96e" font-size="12" opacity="0.8" font-family="serif">Детская «Звёздная»</text>
-              </svg>
-            </div>
-            <div class="gallery__overlay">
-              <h3 class="gallery__title">Детская «Звёздная»</h3>
-              <p class="gallery__cat">Детская · МДФ + Soft Touch</p>
-              <button class="gallery__zoom" data-idx="7" aria-label="Открыть">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-      <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">✕</button>
-      <button class="lightbox__prev" id="lightboxPrev" aria-label="Предыдущий">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <button class="lightbox__next" id="lightboxNext" aria-label="Следующий">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="lightbox__content" id="lightboxContent"></div>
-      <div class="lightbox__caption" id="lightboxCaption"></div>
     </div>
   </section>
 
